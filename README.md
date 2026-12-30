@@ -5,6 +5,12 @@ Mechatronik-Projekt an der FH Aachen
 
 **Autor:** Franck Loïc Foaleng Takam
 
+## Versuchsaufbau
+
+![Gesamtansicht des Demonstrators](WhatsApp%20Bild%202025-07-25%20um%2012.47.44_7b1fb7f1.jpg)
+
+*Experimenteller Aufbau zur pneumatischen Höhenregelung.*
+
 ## Projektbeschreibung
 
 Ziel des Projekts war die Entwicklung und Implementierung eines Demonstrators zur automatisischen Höhenregelung einer pneumatischen Luftfeder. Das System dient der Untersuchung einer möglichen Höhenanpassung von Schienenfahrzeugen für den Kupplungsvorgang.
