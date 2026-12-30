@@ -71,3 +71,9 @@ Die Schaltpläne stellen eine funktionale Rekonstruktion des Versuchsaufbaus dar
 - Sensorik und Aktorik
 - Prototyping und Testing
 
+## Funktionsdemonstration
+
+Die folgende Videoaufnahme zeigt den experimentellen Aufbau und die Funktion des Demonstrators.
+
+[Video der Funktionsdemonstration ansehen](WhatsApp%20Video%202025-07-25%20um%2012.47.43_e48d1519.mp4)
+
